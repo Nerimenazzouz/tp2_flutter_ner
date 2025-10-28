@@ -5,8 +5,28 @@ class SearchPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Center(
-      child: Text('Search Page',style: TextStyle(fontSize: 24)),
+    return Scaffold(
+      body: Column(
+        children: [
+          Expanded(
+            flex: 2,
+            child:
+          Container(
+            color: Colors.greenAccent,
+            child: Center(child: Text('Flex 2')),
+          ),
+          ),
+          Expanded(
+             flex: 3,
+             child: Container(
+            color: Colors.pinkAccent,
+            child: Center(child: Text('Flex 1')),
+          ),
+          ),
+        ],
+      ),
+
+
     );
   }
 }
